@@ -1,0 +1,14 @@
+# Public MCP 도구 카탈로그
+
+Public MCP의 Android·iOS 앱과 게이트웨이가 사용하는 서명된 도구 목록입니다. 이 저장소에는 실행 코드나 인증정보가 없습니다.
+
+## 검증
+
+앱은 내장된 공개키로 public-catalog.json의 payload를 검증합니다. 서명 방식은 ECDSA P-256과 SHA-256이며 signature는 DER 형식입니다. 두 값은 Base64로 인코딩되어 있습니다. 앱과 서버가 지원하고 사용자가 명시적으로 등록한 도구만 실행합니다.
+
+## 이용 안내
+
+- 인증정보는 본인 휴대폰에서만 관리하세요. 이슈나 채팅에 적지 마세요.
+- 서비스별 API 이용약관과 데이터 제공 정책을 확인하세요.
+- 공개 지진 현황은 [미국 지질조사국](https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php) 자료를 사용합니다.
+- 이 프로젝트는 제휴사 공식 앱이 아닙니다.
