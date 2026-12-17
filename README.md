@@ -16,3 +16,7 @@ Public MCP의 Android·iOS 앱과 게이트웨이가 사용하는 서명된 도�
 ## 대한민국 공공 API 참고 자료
 
 [공공 API 목록과 조회 규격](docs/kr-public-data/README.md)에서 제공기관별 서비스와 [인증키 신청·관리 방법](docs/kr-public-data/keys.md)을 확인할 수 있습니다. 이 자료는 연동 검토용입니다. 앱에서 사용할 수 있는 도구는 기존 서명 카탈로그를 따릅니다.
+
+## 공공 API 사용
+
+Public MCP 1.3.0의 [서명된 공공 API 목록](kr-catalog.json)은 공공데이터포털 175개 서비스의 조회 기능 358개와 한국은행 ECOS 6개를 지원합니다. 앱에서 [발급처별 키를 등록](docs/kr-public-data/keys.md)하고 [직접 조회 방법과 지원 범위](docs/kr-public-data/supported.md)를 확인하세요. 기존 버전의 `public-catalog.json`은 유지합니다.
