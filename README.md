@@ -12,3 +12,7 @@ Public MCP의 Android·iOS 앱과 게이트웨이가 사용하는 서명된 도�
 - 서비스별 API 이용약관과 데이터 제공 정책을 확인하세요.
 - 공개 지진 현황은 [미국 지질조사국](https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php) 자료를 사용합니다.
 - 이 프로젝트는 제휴사 공식 앱이 아닙니다.
+
+## 대한민국 공공 API 참고 자료
+
+[공공 API 목록과 조회 규격](docs/kr-public-data/README.md)에서 제공기관별 서비스와 [인증키 신청·관리 방법](docs/kr-public-data/keys.md)을 확인할 수 있습니다. 이 자료는 연동 검토용입니다. 앱에서 사용할 수 있는 도구는 기존 서명 카탈로그를 따릅니다.

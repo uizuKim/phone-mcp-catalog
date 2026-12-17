@@ -1,0 +1,66 @@
+{
+  "format_version": 1,
+  "resource": "key_issuers",
+  "reference_only": true,
+  "executable": false,
+  "as_of": "2026-12-18",
+  "count": 4,
+  "records": [
+    {
+      "issuer": "data_go_kr",
+      "name": "공공데이터포털",
+      "scope": "기본",
+      "signup_url": "https://auth.data.go.kr/sso/common-signup",
+      "apply_url": null,
+      "apply_mode": "서비스별 신청",
+      "manage_url": "https://www.data.go.kr/iim/api/selectApiKeyList.do",
+      "manage_path": "로그인 → 인증키 관리",
+      "apply_guide_url": "https://www.data.go.kr/ugs/selectPublicDataUseGuideMetView.do",
+      "guide_url": "https://www.data.go.kr/bbs/faq/selectFaqView.do?bbsId=FAQ_0000000000000171",
+      "alternate_url": "https://www.data.go.kr/iim/main/mypageMain.do",
+      "login_required": true
+    },
+    {
+      "issuer": "ecos",
+      "name": "한국은행 ECOS",
+      "scope": "기본",
+      "signup_url": "https://ecos.bok.or.kr/api/#/",
+      "apply_url": "https://ecos.bok.or.kr/api/#/",
+      "apply_mode": "발급처 신청",
+      "manage_url": "https://ecos.bok.or.kr/api/#/MyPage",
+      "manage_path": "로그인 → MyPage → 인증키 현황",
+      "apply_guide_url": "https://ecos.bok.or.kr/api/#/ParticipatoryCommunication/FAQ",
+      "guide_url": "https://ecos.bok.or.kr/api/#/ParticipatoryCommunication/QNA/0000031011",
+      "alternate_url": null,
+      "login_required": true
+    },
+    {
+      "issuer": "kma_hub",
+      "name": "기상청 API허브",
+      "scope": "별도 후보",
+      "signup_url": "https://apihub.kma.go.kr/join.do",
+      "apply_url": "https://apihub.kma.go.kr/join.do",
+      "apply_mode": "발급처 신청",
+      "manage_url": "https://apihub.kma.go.kr/",
+      "manage_path": "로그인 → 마이페이지",
+      "apply_guide_url": "https://apihub.kma.go.kr/apiInfo.do",
+      "guide_url": "https://apihub.kma.go.kr/apiInfo.do",
+      "alternate_url": null,
+      "login_required": true
+    },
+    {
+      "issuer": "opendart",
+      "name": "금융감독원 OpenDART",
+      "scope": "별도 후보",
+      "signup_url": "https://opendart.fss.or.kr/uss/umt/EgovMberInsertView.do",
+      "apply_url": "https://opendart.fss.or.kr/uss/umt/EgovMberInsertView.do",
+      "apply_mode": "발급처 신청",
+      "manage_url": "https://opendart.fss.or.kr/mng/apiUsageStatusView.do",
+      "manage_path": "로그인 → 인증키 신청/관리 → 오픈API 이용현황",
+      "apply_guide_url": "https://opendart.fss.or.kr/uss/umt/EgovMberInsertView.do",
+      "guide_url": "https://opendart.fss.or.kr/cop/bbs/selectArticleList.do?bbsId=B0000000000000000002",
+      "alternate_url": "https://opendart.fss.or.kr/mng/userApiKeyListView.do",
+      "login_required": true
+    }
+  ]
+}

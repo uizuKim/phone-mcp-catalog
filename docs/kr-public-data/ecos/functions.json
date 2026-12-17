@@ -1,0 +1,224 @@
+{
+  "format_version": 1,
+  "resource": "ecos_functions",
+  "reference_only": true,
+  "executable": false,
+  "as_of": "2026-12-18",
+  "source_url": "https://ecos.bok.or.kr/api/#/DevGuide/DevSpeciflcation",
+  "method_source": "https://ecos.bok.or.kr/api/#/DevGuide/LanguageDevGuide",
+  "count": 6,
+  "records": [
+    {
+      "service": "KeyStatisticList",
+      "title": "100대 통계지표",
+      "kind": "수치 조회",
+      "method": "GET",
+      "base_url": "https://ecos.bok.or.kr/api/KeyStatisticList",
+      "auth": {
+        "in": "path",
+        "name": "API_KEY",
+        "position_after_service": 1
+      },
+      "required_path_parameters": [
+        "FORMAT",
+        "LANG",
+        "START_ROW",
+        "END_ROW"
+      ],
+      "optional_path_parameters": [],
+      "response_field_names": [
+        "CLASS_NAME",
+        "KEYSTAT_NAME",
+        "DATA_VALUE",
+        "CYCLE",
+        "UNIT_NAME"
+      ],
+      "numeric_fields": [
+        "DATA_VALUE"
+      ],
+      "response_format": "JSON+XML",
+      "source_url": "https://ecos.bok.or.kr/api/#/DevGuide/DevSpeciflcation"
+    },
+    {
+      "service": "StatisticItemList",
+      "title": "통계 세부항목 목록",
+      "kind": "통계항목 메타데이터",
+      "method": "GET",
+      "base_url": "https://ecos.bok.or.kr/api/StatisticItemList",
+      "auth": {
+        "in": "path",
+        "name": "API_KEY",
+        "position_after_service": 1
+      },
+      "required_path_parameters": [
+        "FORMAT",
+        "LANG",
+        "START_ROW",
+        "END_ROW",
+        "STAT_CODE"
+      ],
+      "optional_path_parameters": [],
+      "response_field_names": [
+        "STAT_CODE",
+        "STAT_NAME",
+        "GRP_CODE",
+        "GRP_NAME",
+        "ITEM_CODE",
+        "ITEM_NAME",
+        "P_ITEM_CODE",
+        "P_ITEM_NAME",
+        "CYCLE",
+        "START_TIME",
+        "END_TIME",
+        "DATA_CNT",
+        "UNIT_NAME",
+        "WEIGHT"
+      ],
+      "numeric_fields": [
+        "DATA_CNT",
+        "WEIGHT"
+      ],
+      "response_format": "JSON+XML",
+      "source_url": "https://ecos.bok.or.kr/api/#/DevGuide/DevSpeciflcation"
+    },
+    {
+      "service": "StatisticMeta",
+      "title": "통계메타DB",
+      "kind": "통계 설명",
+      "method": "GET",
+      "base_url": "https://ecos.bok.or.kr/api/StatisticMeta",
+      "auth": {
+        "in": "path",
+        "name": "API_KEY",
+        "position_after_service": 1
+      },
+      "required_path_parameters": [
+        "FORMAT",
+        "LANG",
+        "START_ROW",
+        "END_ROW",
+        "DATA_NAME"
+      ],
+      "optional_path_parameters": [],
+      "response_field_names": [
+        "LVL",
+        "P_CONT_CODE",
+        "CONT_CODE",
+        "CONT_NAME",
+        "META_DATA"
+      ],
+      "numeric_fields": [],
+      "response_format": "JSON+XML",
+      "source_url": "https://ecos.bok.or.kr/api/#/DevGuide/DevSpeciflcation"
+    },
+    {
+      "service": "StatisticSearch",
+      "title": "통계 조회 조건 설정",
+      "kind": "수치 조회",
+      "method": "GET",
+      "base_url": "https://ecos.bok.or.kr/api/StatisticSearch",
+      "auth": {
+        "in": "path",
+        "name": "API_KEY",
+        "position_after_service": 1
+      },
+      "required_path_parameters": [
+        "FORMAT",
+        "LANG",
+        "START_ROW",
+        "END_ROW",
+        "STAT_CODE",
+        "CYCLE",
+        "START_TIME",
+        "END_TIME"
+      ],
+      "optional_path_parameters": [
+        "ITEM_CODE1",
+        "ITEM_CODE2",
+        "ITEM_CODE3",
+        "ITEM_CODE4"
+      ],
+      "response_field_names": [
+        "STAT_CODE",
+        "STAT_NAME",
+        "ITEM_CODE1",
+        "ITEM_NAME1",
+        "ITEM_CODE2",
+        "ITEM_NAME2",
+        "ITEM_CODE3",
+        "ITEM_NAME3",
+        "ITEM_CODE4",
+        "ITEM_NAME4",
+        "UNIT_NAME",
+        "WGT",
+        "TIME",
+        "DATA_VALUE"
+      ],
+      "numeric_fields": [
+        "DATA_VALUE",
+        "WGT"
+      ],
+      "response_format": "JSON+XML",
+      "source_url": "https://ecos.bok.or.kr/api/#/DevGuide/DevSpeciflcation"
+    },
+    {
+      "service": "StatisticTableList",
+      "title": "서비스 통계 목록",
+      "kind": "메타데이터",
+      "method": "GET",
+      "base_url": "https://ecos.bok.or.kr/api/StatisticTableList",
+      "auth": {
+        "in": "path",
+        "name": "API_KEY",
+        "position_after_service": 1
+      },
+      "required_path_parameters": [
+        "FORMAT",
+        "LANG",
+        "START_ROW",
+        "END_ROW"
+      ],
+      "optional_path_parameters": [
+        "STAT_CODE"
+      ],
+      "response_field_names": [
+        "P_STAT_CODE",
+        "STAT_CODE",
+        "STAT_NAME",
+        "CYCLE",
+        "SRCH_YN",
+        "ORG_NAME"
+      ],
+      "numeric_fields": [],
+      "response_format": "JSON+XML",
+      "source_url": "https://ecos.bok.or.kr/api/#/DevGuide/DevSpeciflcation"
+    },
+    {
+      "service": "StatisticWord",
+      "title": "통계용어사전",
+      "kind": "용어 설명",
+      "method": "GET",
+      "base_url": "https://ecos.bok.or.kr/api/StatisticWord",
+      "auth": {
+        "in": "path",
+        "name": "API_KEY",
+        "position_after_service": 1
+      },
+      "required_path_parameters": [
+        "FORMAT",
+        "LANG",
+        "START_ROW",
+        "END_ROW",
+        "WORD"
+      ],
+      "optional_path_parameters": [],
+      "response_field_names": [
+        "WORD",
+        "CONTENT"
+      ],
+      "numeric_fields": [],
+      "response_format": "JSON+XML",
+      "source_url": "https://ecos.bok.or.kr/api/#/DevGuide/DevSpeciflcation"
+    }
+  ]
+}
